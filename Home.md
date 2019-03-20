@@ -1,4 +1,4 @@
 Welcome to the ih-feedhack wiki!
 
 -- Vision of our app
-https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/r-yoshimoto/b95d8eacea2542dbeccaff5a904d530b/raw/Untitled Document
+https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/r-yoshimoto/c60a7ea47b6b0197b9291b22346d5816/raw/ih-feedback

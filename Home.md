@@ -4,4 +4,4 @@ Welcome to the ih-feedhack wiki!
 https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/r-yoshimoto/c60a7ea47b6b0197b9291b22346d5816/raw/ih-feedback
 
 -- Action Workflow
-https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/r-yoshimoto/38ce06f2dff252fd91dff025f8004721/raw/actions-workflow
+https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/r-yoshimoto/4fbca9f1a554ac1d3e208acbbd6517a1/raw/actions-workflow

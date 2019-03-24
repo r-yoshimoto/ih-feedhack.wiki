@@ -5,3 +5,6 @@ https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/r-yoshi
 
 -- Action Workflow
 https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/r-yoshimoto/4fbca9f1a554ac1d3e208acbbd6517a1/raw/actions-workflow
+
+-- Figma Skecth for Homepage
+https://www.figma.com/file/Kw2IpqVmfzHbVddnwcuIptPx/Untitled?node-id=0%3A1

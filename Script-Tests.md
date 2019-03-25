@@ -29,3 +29,13 @@
 
 # Edit Profile
 
+### 1. Changing "full name" should correct the name
+* The name should not be less than a character, otherwise it should prompt an error message.
+* If the fields are empty, you should be prompt an error message.
+
+# Edit Profile / Change Password
+
+* User can't change his password for the same current password, an error message should prompt if he tries to.
+* The password should be challenged. If they are not equal, you will be prompt an error message.
+* All fields should be filled, otherwise an error message should prompt.
+* The account will be locked until the user confirms the new e-mail.

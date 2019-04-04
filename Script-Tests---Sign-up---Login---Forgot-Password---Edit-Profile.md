@@ -2,8 +2,9 @@
 
 ### 1. You should not be able to register with any info missing.
 
-### 2. You should not be able to register an already recorded e-mail on our records.
-* Trying to do so, you should be asked if you want to recover your password.
+### 2. If you try to register an already recorded e-mail on our records:
+* If its status is "Pending", the signup workflow should work;
+* If its status is "Active", you should be asked if you want to recover your password.
 
 ### 3. When Signing-up, we will ask you to confirm your e-mail.
 * When signing-up, you should be prompt a success message.
